@@ -1,4 +1,4 @@
-# 🛠️ Personal Details Collection System – Backend
+#  Personal Details Collection System – Backend
 
 This repository contains the **backend API** for the **Personal Details Collection System**, a secure web-based application that allows users to submit personal information and enables administrators to manage user records and announcements.
 
@@ -6,7 +6,7 @@ The backend is built using **Node.js and Express**, integrates with **Supabase A
 
 ---
 
-## 🔗 Project Architecture
+##  Project Architecture
 
 This project is divided into **two separate repositories**:
 
