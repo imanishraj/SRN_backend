@@ -20,11 +20,11 @@ This project is divided into **two separate repositories**:
   - Handles role-based authorization  
   - Manages database operations and announcements  
 
-⚠️ **This backend must be running for the frontend application to function properly.**
+ **This backend must be running for the frontend application to function properly.**
 
 ---
 
-## 🚀 Features
+##  Features
 
 ### Authentication & Authorization
 - Supabase JWT token verification
@@ -40,7 +40,7 @@ This project is divided into **two separate repositories**:
   - Edit user records
   - Delete user records
 
-### 📢 Announcements Module
+###  Announcements Module
 - Admins can:
   - Create announcements
   - Update existing announcements
@@ -51,7 +51,7 @@ This project is divided into **two separate repositories**:
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - **Runtime:** Node.js
 - **Framework:** Express.js
@@ -62,7 +62,7 @@ This project is divided into **two separate repositories**:
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```text
 /src
@@ -80,7 +80,7 @@ This project is divided into **two separate repositories**:
 server.js
 ```
 
-## 🔐 API Security Flow
+##  API Security Flow
 
 1. Frontend sends requests with Supabase JWT token in request headers  
 2. Backend middleware verifies the JWT token  
@@ -89,21 +89,21 @@ server.js
 
 ---
 
-## 🔗 Related Repository
+##  Related Repository
 
 - **Frontend Repository:**  
-  👉 https://github.com/J-joke-r/SRN_frontend
+   https://github.com/J-joke-r/SRN_frontend
 
 ---
 
-## 👨‍💻 Author
+##  Author
 
 **Manish R**  
 Aspiring Full Stack Developer  
 
 ---
 
-## 📌 Future Enhancements(All completed and updated in code)
+##  Future Enhancements(All completed and updated in code)
 
 - Pagination and filtering APIs  
 - CSV export endpoints for admin data  
